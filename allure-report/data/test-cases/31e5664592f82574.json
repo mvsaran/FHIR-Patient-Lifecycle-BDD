@@ -1,0 +1,370 @@
+{
+  "uid" : "31e5664592f82574",
+  "name" : "Full Patient Lifecycle",
+  "fullName" : "src/test/resources/features/PatientLifecycle.feature:6",
+  "historyId" : "883d06e44fffd2c08d8a6879751b31d5",
+  "time" : {
+    "start" : 1756878025589,
+    "stop" : 1756878036959,
+    "duration" : 11370
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "stepdefs.Hooks.beforeScenario()",
+    "time" : {
+      "start" : 1756878025595,
+      "stop" : 1756878025604,
+      "duration" : 9
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Given I have a FHIR server running",
+      "time" : {
+        "start" : 1756878025693,
+        "stop" : 1756878030237,
+        "duration" : 4544
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "When I create a new Patient",
+      "time" : {
+        "start" : 1756878030239,
+        "stop" : 1756878032205,
+        "duration" : 1966
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "Then the Patient is created successfully",
+      "time" : {
+        "start" : 1756878032206,
+        "stop" : 1756878032206,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "And I store the Patient ID",
+      "time" : {
+        "start" : 1756878032206,
+        "stop" : 1756878032207,
+        "duration" : 1
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "When I create a new Encounter for the Patient",
+      "time" : {
+        "start" : 1756878032207,
+        "stop" : 1756878032914,
+        "duration" : 707
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "Then the Encounter is created successfully",
+      "time" : {
+        "start" : 1756878032915,
+        "stop" : 1756878032916,
+        "duration" : 1
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "And I store the Encounter ID",
+      "time" : {
+        "start" : 1756878032917,
+        "stop" : 1756878032917,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "When I create a new Appointment for the Patient",
+      "time" : {
+        "start" : 1756878032917,
+        "stop" : 1756878033902,
+        "duration" : 985
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "Then the Appointment is created successfully",
+      "time" : {
+        "start" : 1756878033903,
+        "stop" : 1756878033904,
+        "duration" : 1
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "And I store the Appointment ID",
+      "time" : {
+        "start" : 1756878033904,
+        "stop" : 1756878033904,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "When I create a new Observation for the Patient",
+      "time" : {
+        "start" : 1756878033905,
+        "stop" : 1756878034926,
+        "duration" : 1021
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "Then the Observation is created successfully",
+      "time" : {
+        "start" : 1756878034927,
+        "stop" : 1756878034927,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "And I store the Observation ID",
+      "time" : {
+        "start" : 1756878034927,
+        "stop" : 1756878034928,
+        "duration" : 1
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "When I create a new MedicationRequest for the Patient",
+      "time" : {
+        "start" : 1756878034928,
+        "stop" : 1756878035922,
+        "duration" : 994
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "Then the MedicationRequest is created successfully",
+      "time" : {
+        "start" : 1756878035922,
+        "stop" : 1756878035923,
+        "duration" : 1
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "And I store the MedicationRequest ID",
+      "time" : {
+        "start" : 1756878035923,
+        "stop" : 1756878035923,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "When I delete the Patient",
+      "time" : {
+        "start" : 1756878035923,
+        "stop" : 1756878036950,
+        "duration" : 1027
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    }, {
+      "name" : "Then the Patient is deleted successfully",
+      "time" : {
+        "start" : 1756878036950,
+        "stop" : 1756878036951,
+        "duration" : 1
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "stepsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 18,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  },
+  "afterStages" : [ {
+    "name" : "stepdefs.Hooks.afterScenario()",
+    "time" : {
+      "start" : 1756878036953,
+      "stop" : 1756878036953,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "host",
+    "value" : "Saran"
+  }, {
+    "name" : "thread",
+    "value" : "20040@Saran.main(1)"
+  }, {
+    "name" : "feature",
+    "value" : "Patient Full Lifecycle with FHIR Resources"
+  }, {
+    "name" : "story",
+    "value" : "Full Patient Lifecycle"
+  }, {
+    "name" : "suite",
+    "value" : "Patient Full Lifecycle with FHIR Resources"
+  }, {
+    "name" : "testClass",
+    "value" : "Full Patient Lifecycle"
+  }, {
+    "name" : "framework",
+    "value" : "cucumber4jvm"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "gherkin_uri",
+    "value" : "file:///C:/Users/mvsar/eclipse-workspace/FHIR-Patient-Lifecycle-BDD/src/test/resources/features/PatientLifecycle.feature"
+  }, {
+    "name" : "package",
+    "value" : "src.test.resources.features.PatientLifecycle_feature.Patient Full Lifecycle with FHIR Resources"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "31e5664592f82574.json",
+  "parameterValues" : [ ]
+}

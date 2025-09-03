@@ -1,0 +1,22 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "name" : "packages",
+  "children" : [ {
+    "name" : "src.test.resources.features.PatientLifecycle_feature.Patient Full Lifecycle with FHIR Resources",
+    "children" : [ {
+      "name" : "Full Patient Lifecycle",
+      "uid" : "276b211d9b76115c",
+      "parentUid" : "abc9635ea0740a9c5653184b0e89c8a5",
+      "status" : "passed",
+      "time" : {
+        "start" : 1756878444405,
+        "stop" : 1756878455178,
+        "duration" : 10773
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "src.test.resources.features.PatientLifecycle_feature.Patient Full Lifecycle with FHIR Resources"
+  } ]
+}

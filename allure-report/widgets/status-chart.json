@@ -1,0 +1,11 @@
+[ {
+  "uid" : "276b211d9b76115c",
+  "name" : "Full Patient Lifecycle",
+  "time" : {
+    "start" : 1756878444405,
+    "stop" : 1756878455178,
+    "duration" : 10773
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

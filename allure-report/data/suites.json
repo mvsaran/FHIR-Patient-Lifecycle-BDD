@@ -1,0 +1,22 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "Patient Full Lifecycle with FHIR Resources",
+    "children" : [ {
+      "name" : "Full Patient Lifecycle",
+      "uid" : "276b211d9b76115c",
+      "parentUid" : "6e995104c9227225f5aac3a14b3d608f",
+      "status" : "passed",
+      "time" : {
+        "start" : 1756878444405,
+        "stop" : 1756878455178,
+        "duration" : 10773
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "6e995104c9227225f5aac3a14b3d608f"
+  } ]
+}

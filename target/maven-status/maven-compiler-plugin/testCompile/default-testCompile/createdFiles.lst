@@ -1,0 +1,9 @@
+stepdefs\Hooks.class
+stepdefs\ObservationSteps.class
+stepdefs\PatientSteps.class
+utils\TestContext.class
+utils\ApiClient.class
+runners\TestRunner.class
+stepdefs\EncounterSteps.class
+stepdefs\MedicationSteps.class
+stepdefs\AppointmentSteps.class
