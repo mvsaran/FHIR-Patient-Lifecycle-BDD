@@ -80,7 +80,8 @@ allure serve allure-results
 
 Below is a sample output report generated for this project:
 
-![Allure Report](sample-allure-report.png)
+![Allure Report] <img width="1067" height="902" alt="Allure Report" src="https://github.com/user-attachments/assets/5d93c60e-73f9-4deb-804b-21dcb278d9c4" />
+
 
 ------------------------------------------------------------------------
 
@@ -121,3 +122,12 @@ git push -u origin main
     Medication, and Observation resources.
 -   **Allure Reporting** for better visualization of test execution
     results.
+
+----------------------------------------------------------------------
+## Future Enhancements
+- Add more FHIR resources for validation.
+- Integrate CI/CD pipeline with Jenkins or GitHub Actions.
+- Extend reporting with categories & history trends in Allure.
+----------------------------------------------------------------------
+## Author
+**Saran Kumar**
